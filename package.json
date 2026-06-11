@@ -1,0 +1,15 @@
+{
+  "name": "retirewise",
+  "version": "1.0.0",
+  "description": "RetireWise — Retirement Planner for NRIs in America",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}
